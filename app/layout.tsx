@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { BackToTop } from "@/components/layout/BackToTop";
+import { DotField } from "@/components/layout/DotField";
 import { ToastProvider } from "@/components/ui/Toast";
 import { company } from "@/data/site";
 
@@ -43,6 +44,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={sans.variable} data-scroll-behavior="smooth">
       <body className="min-h-dvh flex flex-col">
+        <DotField />
         <ToastProvider>
           <Header />
           <main id="main" className="flex-1">

@@ -19,7 +19,7 @@ export function CtaBand({
   className,
 }: CtaBandProps) {
   return (
-    <section className={cn("border-t border-line/60 bg-bg py-16 sm:py-20", className)}>
+    <section className={cn("border-t border-line/60 py-16 sm:py-20", className)}>
       <div className="container-page">
         <FadeIn trigger="view" distance={28} duration={1}>
           <div className="edge-light relative overflow-hidden rounded-xl border border-line bg-gradient-to-br from-brand-deep/70 via-card to-card p-6 sm:p-10 lg:p-12">

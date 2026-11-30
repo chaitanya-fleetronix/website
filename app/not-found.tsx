@@ -2,7 +2,7 @@ import { EmptyState } from "@/components/ui/states";
 
 export default function NotFound() {
   return (
-    <section className="bg-bg py-24">
+    <section className="py-24">
       <div className="container-page max-w-xl">
         <EmptyState
           title="Page not found"
