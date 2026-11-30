@@ -5,7 +5,7 @@ import { companyIntro } from "@/data/home";
 
 export function CompanyIntro() {
   return (
-    <section className="relative overflow-hidden border-t border-line/60 bg-bg-alt" aria-labelledby="company-heading">
+    <section className="relative overflow-hidden border-t border-line/60 bg-white/3" aria-labelledby="company-heading">
       {/* Photograph: beside the copy on wide screens, a dimmed backdrop on small ones. */}
       <FadeIn
         trigger="view"

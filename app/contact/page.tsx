@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <>
-      <section className="relative overflow-hidden border-b border-line/60 bg-bg ambient-burgundy">
+      <section className="relative overflow-hidden border-b border-line/60 ambient-burgundy">
         <div className="container-page grid gap-12 py-14 sm:py-20 lg:grid-cols-[1fr_1.15fr] lg:gap-16 lg:py-24">
           {/* Contact information */}
           <div>

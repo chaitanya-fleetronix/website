@@ -5,10 +5,15 @@ import { Reveal } from "./Reveal";
 
 type Tone = "default" | "alt" | "brand";
 
+/**
+ * Sections stay see-through so the site-wide dot field (DotField) shows
+ * behind them. "alt" lifts the page colour with a faint white wash, which
+ * lands on the same shade as --color-bg-alt.
+ */
 const tones: Record<Tone, string> = {
-  default: "bg-bg",
-  alt: "bg-bg-alt",
-  brand: "bg-bg ambient-burgundy",
+  default: "",
+  alt: "bg-white/3",
+  brand: "ambient-burgundy",
 };
 
 interface SectionProps extends HTMLAttributes<HTMLElement> {

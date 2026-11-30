@@ -19,7 +19,7 @@ interface PageHeroProps {
 /** Shared page opener for the inner pages. Copy enters line by line on load. */
 export function PageHero({ kicker, title, description, actions, image, aside, className, children }: PageHeroProps) {
   return (
-    <section className={cn("relative overflow-hidden border-b border-line/60 bg-bg ambient-burgundy", className)}>
+    <section className={cn("relative overflow-hidden border-b border-line/60 ambient-burgundy", className)}>
       {image ? (
         <FadeIn
           from="none"
